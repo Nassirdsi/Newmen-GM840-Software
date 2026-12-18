@@ -1,0 +1,9 @@
+{
+    "theme": "dark",
+    "accent": "#ff7900",
+    "socd_enabled": false,
+    "rapid_trigger_enabled": false,
+    "actuation_point": 1.5,
+    "release_point": 0.1,
+    "key_mappings": []
+}
